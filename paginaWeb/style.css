@@ -1,0 +1,228 @@
+/* --- 1. Reset y Variables (Guía de Estilo)  --- */
+:root {
+    --primary-color: #0056b3;
+    --secondary-color: #ff9900;
+    --bg-color: #f4f4f4;
+    --text-color: #333333;
+    --white: #ffffff;
+    --font-main: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #333333;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+}
+
+
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section-padding {
+    padding: 60px 0;
+}
+
+.bg-light {
+    background-color: #e9ecef;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+/*cabeceras y nav */ 
+.main-header {
+    background-color: #0056b3;
+    color: #ffffff;
+    padding: 1rem 0;
+    position: sticky; 
+    top: 0;
+    z-index: 1000;
+}
+
+.main-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #ffffff;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+}
+
+.main-nav li {
+    margin-left: 20px;
+}
+
+.main-nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.main-nav a:hover {
+    color: #ff9900;
+}
+
+/*botones */
+.btn {
+    display: inline-block;
+    background-color: #ff9900;
+    color: #ffffff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #e68a00;
+}
+
+
+
+/*conten/*
+
+/* banner */
+.hero {
+    background-color: #333;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0,0,0,0.6)), url('https://www.neobyte.es/img/cms/NeoLandings/SobreNosotros/Tienda-Neobyte-177-7-min.jpg');
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+
+/*productos */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.product-card {
+    background: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.image-placeholder {
+    background-color: #ddd;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #666;
+}
+
+.card-info {
+    padding: 20px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.price {
+    display: block;
+    font-size: 1.2rem;
+    color: #0056b3;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+/* pie */
+
+.main-footer {
+    background-color: #222;
+    color: #ccc;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+.social-links a {
+    color: #ff9900;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+#foto1{
+    background-image: url('https://i.blogs.es/fda072/iphone-18/1200_900.jpeg');
+    background-size: cover;
+    background-position: center;
+}
+
+#foto2{
+    background-image: url('https://i.blogs.es/5107bd/iphone-17-pro/1366_521.jpeg');
+    background-size: cover;
+    background-position: center;
+}
+
+#foto3{
+    background-image: url('https://i.ytimg.com/vi/sHXaulkSgrw/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDAqSD4pVh86eOBhIhqeKMuFewtiA');
+    background-size: cover;
+    background-position: center;
+}
+
+
+@media (min-width: 768px) {
+    .grid-2 {
+        grid-template-columns: 1fr 1fr; 
+    }
+}
+
+@media (max-width: 768px) {
+    .main-header .container {
+        flex-direction: column;
+    }
+    .main-nav {
+        margin-top: 15px;
+    }
+}
